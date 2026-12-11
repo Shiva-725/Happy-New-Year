@@ -92,7 +92,7 @@ get('share').onclick=()=>{
  get('shareUrl').placeholder='Your link appears when this site is online';
  get('copyLoveLink').disabled=!online;
  get('copyLoveLink').textContent='Copy link';
- get('whatsappShare').href='https://wa.me/?text='+encodeURIComponent('Join us in celebrating the wedding of Aryan and Araya. '+loveUrl);
+ get('whatsappShare').href='https://wa.me/?text='+encodeURIComponent('Happy New Year 2027! Open your New Year greeting here. '+loveUrl);
  get('shareStatus').textContent=online?'':'Link sharing works once the website is online.';
  get('shareDialog').showModal();
 };
@@ -104,7 +104,7 @@ get('copyLoveLink').onclick=async()=>{
  get('copyLoveLink').textContent=copied?'Copied ✓':'Copy link';
 };
 get('nativeShare').onclick=async()=>{
- const data={title:'Happy New Year 2027',text:'Join us in celebrating the wedding of Aryan and Araya.',url:loveUrl};
+ const data={title:'Happy New Year 2027',text:'Happy New Year 2027! Open your New Year greeting here.',url:loveUrl};
  try{
   await navigator.share(data);
   get('shareStatus').textContent='Shared with love ♥';
